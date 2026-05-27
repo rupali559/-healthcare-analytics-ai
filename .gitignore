@@ -1,0 +1,9 @@
+.env
+backend/.env
+ml-service/.env
+node_modules/
+ml-service/venv/
+frontend/node_modules/
+__pycache__/
+*.pyc
+frontend/build/
