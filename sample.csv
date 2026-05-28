@@ -1,0 +1,16 @@
+country,disease,cases,deaths,year
+USA,Malaria,5000,120,2020
+India,Malaria,15000,450,2020
+Brazil,Dengue,8000,200,2020
+Nigeria,Malaria,20000,600,2020
+China,COVID,30000,800,2020
+USA,Dengue,3000,80,2021
+India,COVID,50000,1200,2021
+Brazil,Malaria,6000,150,2021
+Nigeria,COVID,12000,350,2021
+China,Malaria,2000,50,2021
+USA,Malaria,4500,100,2022
+India,Dengue,18000,400,2022
+Brazil,COVID,9000,220,2022
+Nigeria,Dengue,7000,180,2022
+China,Dengue,3500,90,2022
